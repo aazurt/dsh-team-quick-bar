@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Team Quick Bar",
+    "description": "Shows leader model, teammate default model and subagent concurrency controls below the composer or in the New Session options row while Agent Teams mode is on.",
+    "detail": "docs/DETAIL.md"
+  }
+}

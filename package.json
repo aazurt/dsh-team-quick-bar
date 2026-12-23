@@ -1,0 +1,87 @@
+{
+  "name": "dsh-team-quick-bar",
+  "version": "1.1.0",
+  "description": "Team Quick Bar for DeepSeek Harness: leader model, teammate default model and subagent concurrency controls when Agent Teams is enabled.",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "author": "aazurt",
+  "homepage": "https://github.com/aazurt/dsh-team-quick-bar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aazurt/dsh-team-quick-bar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aazurt/dsh-team-quick-bar/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-teams",
+    "subagent",
+    "model-selection",
+    "ui"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-0 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets/icon-512.png"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "description": "Team Quick Bar — 团队快捷栏：Agent Teams 模式下在输入框下方或新会话选项行快捷设置领队模型、队友默认模型与子代理并发上限。",
+      "descriptionDetail": "docs/DETAIL.md",
+      "icon": "icon.svg"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-model-selection"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-client-locale": ">=0.3.0-0 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.3.0-0 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.3.0-0 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-model-selection": ">=0.3.0-0 <0.4.0-0",
+    "react": "^18.2.0 || ^19.3.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-client-locale": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-conversation": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-settings": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-model-selection": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  }
+}
