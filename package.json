@@ -1,6 +1,6 @@
 {
   "name": "dsh-team-quick-bar",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Team Quick Bar for DeepSeek Harness: leader model, teammate default model and subagent concurrency controls when Agent Teams is enabled.",
   "private": false,
   "type": "module",
@@ -23,7 +23,7 @@
     "ui"
   ],
   "engines": {
-    "dsh": ">=0.3.0-0 <0.4.0-0"
+    "dsh": ">=0.3.0-0 <0.5.0-0"
   },
   "exports": {
     ".": "./index.js",
@@ -61,10 +61,10 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-client-locale": ">=0.3.0-0 <0.4.0-0",
-    "@deepseek-ai/dsh-client-ui-conversation": ">=0.3.0-0 <0.4.0-0",
-    "@deepseek-ai/dsh-client-ui-settings": ">=0.3.0-0 <0.4.0-0",
-    "@deepseek-ai/dsh-client-ui-model-selection": ">=0.3.0-0 <0.4.0-0",
+    "@deepseek-ai/dsh-client-locale": ">=0.3.0-0 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.3.0-0 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.3.0-0 <0.5.0-0",
+    "@deepseek-ai/dsh-client-ui-model-selection": ">=0.3.0-0 <0.5.0-0",
     "react": "^18.2.0 || ^19.3.1"
   },
   "peerDependenciesMeta": {

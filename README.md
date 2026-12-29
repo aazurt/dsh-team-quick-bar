@@ -31,12 +31,12 @@
 
 ## 安装
 
-要求：DSH `0.3.x`（已在 `0.3.0-rc.4` 实测）。
+要求：DSH `0.3.x` – `0.4.x`（已在 `0.3.0-rc.4` 与 `0.4.0-rc.1` 实测）。
 
 ### 从 GitHub Release 预构建包安装（推荐）
 
 ```sh
-dsh plugin --profile <profile> add https://github.com/aazurt/dsh-team-quick-bar/releases/download/v1.1.0/dsh-team-quick-bar-1.1.0.tgz
+dsh plugin --profile <profile> add https://github.com/aazurt/dsh-team-quick-bar/releases/download/v1.2.0/dsh-team-quick-bar-1.2.0.tgz
 ```
 
 ### 从 GitHub 源码安装
@@ -58,7 +58,7 @@ dsh plugin --profile <profile> add github:aazurt/dsh-team-quick-bar
 
 ## 兼容性
 
-- 已实测：DeepSeek Harness `0.3.0-rc.4`（Desktop，Windows），同时验证了会话 dock 与首页选项行两个槽位。
+- 已实测：DeepSeek Harness `0.3.0-rc.4` 与 `0.4.0-rc.1`（Desktop，Windows），同时验证了会话 dock 与首页选项行两个槽位。
 - 依赖声明：`@deepseek-ai/dsh-client-locale`、`dsh-client-ui-conversation`、`dsh-client-ui-settings`、`dsh-client-ui-model-selection`，均为可选 peer dependency，由宿主提供。
 - React 兼容 `^18.2.0 || ^19.3.1`。
 

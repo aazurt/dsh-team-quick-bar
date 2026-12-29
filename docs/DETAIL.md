@@ -35,15 +35,15 @@
 
 ## 兼容性
 
-- 已在 DeepSeek Harness `0.3.0-rc.4` 上验证。
-- `engines.dsh`：`>=0.3.0-0 <0.4.0-0`。
+- 已在 DeepSeek Harness `0.3.0-rc.4` 与 `0.4.0-rc.1` 上验证。
+- `engines.dsh`：`>=0.3.0-0 <0.5.0-0`。
 - 可选 peer dependencies：`@deepseek-ai/dsh-client-locale`、`@deepseek-ai/dsh-client-ui-conversation`、`@deepseek-ai/dsh-client-ui-settings`、`@deepseek-ai/dsh-client-ui-model-selection`；React `^18.2.0 || ^19.3.1`。
 
 ## 安装
 
 ```sh
 # 从 GitHub Release 预构建包
-dsh plugin --profile <profile> add https://github.com/aazurt/dsh-team-quick-bar/releases/download/v1.1.0/dsh-team-quick-bar-1.1.0.tgz
+dsh plugin --profile <profile> add https://github.com/aazurt/dsh-team-quick-bar/releases/download/v1.2.0/dsh-team-quick-bar-1.2.0.tgz
 
 # 或从 GitHub 源码
 dsh plugin --profile <profile> add github:aazurt/dsh-team-quick-bar
